@@ -1,16 +1,29 @@
-## Hi there 👋
+# Анна Ванчина
+Инженер по тестированию (Manual)
 
-<!--
-**AnnaVanchina27/AnnaVanchina27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Обо мне
+В тестирование пришла осознанно, так как мне близок азарт поиска дефектов и оптимизации систем.
+Умею писать тест‑кейсы, чек‑листы, баг‑репорты, тестировать web, mobile, API (Postman, Swagger), работать с SQL (SELECT, JOIN, WHERE, GROUP BY).
 
-Here are some ideas to get you started:
+## Навыки
+- Тестирование: Manual, функциональное, регрессионное, исследовательское, API
+- Инструменты: Postman, Swagger, DevTools, Android Studio, Figma, YouGile, Google Таблицы
+- API: REST, JSON, базовое понимание XML
+- Базы данных: SQL (SELECT, JOIN, WHERE, GROUP BY)
+- Языки: Python (базовый уровень, учебные автотесты на pytest)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Проекты
+
+## Образование
+- Yandex Practicum - QA‑инженер, 9 месяцев, 2025 - 2026
+- АНО ДПО «Международный институт интеграционного развития» — Психолог‑консультант, 2021
+- РГГМУ, Санкт‑Петербург — Менеджер (экологический туризм), 2013
+
+## Контакты
+- Email: annavanchina@yandex.ru
+- Telegram: +79265787312
+- HH: https://podolsk.hh.ru/resume/bbe02195ff0d1464210039ed1f444b5a6e4c77
+
+## Статус
+Открыта к предложениям на позицию Инженер по тестированию / Manual QA.
