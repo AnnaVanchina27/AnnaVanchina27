@@ -1,29 +1,28 @@
 # Анна Ванчина
-Инженер по тестированию (Manual)
 
-## Обо мне
-В тестирование пришла осознанно, так как мне близок азарт поиска дефектов и оптимизации систем.
-Умею писать тест‑кейсы, чек‑листы, баг‑репорты, тестировать web, mobile, API (Postman, Swagger), работать с SQL (SELECT, JOIN, WHERE, GROUP BY).
+QA-инженер (тестирование Web и REST API, работа с БД и очередями сообщений, базовая автоматизация на Python).
 
-## Навыки
-- Тестирование: Manual, функциональное, регрессионное, исследовательское, API
-- Инструменты: Postman, Swagger, DevTools, Android Studio, Figma, YouGile, Google Таблицы
-- API: REST, JSON, базовое понимание XML
-- Базы данных: SQL (SELECT, JOIN, WHERE, GROUP BY)
-- Языки: Python (базовый уровень, учебные автотесты на pytest)
+## Стек
 
+- Web
+- REST API
+- Postman (коллекции, окружения, автопроверки на JavaScript)
+- PostgreSQL (SQL-запросы, проверка целостности данных)
+- Apache Kafka (UI for Apache Kafka, анализ событий и оффсетов)
+- Kibana
+- Python + pytest (`requests`)
+- DevTools
+- Swagger
+- Git
+- Jira / Test IT
 
 ## Проекты
 
-## Образование
-- Yandex Practicum - QA‑инженер, 9 месяцев, 2025 - 2026
-- АНО ДПО «Международный институт интеграционного развития» - Психолог‑консультант, 2021
-- РГГМУ, Санкт‑Петербург - Менеджер (экологический туризм), 2013
+- [`qa-portfolio`](https://github.com/AnnaVanchina27/qa-portfolio) — портфолио QA-артефактов: командный проект LINKA (Postman-коллекция с автопроверками, проверка PostgreSQL, публичные баг-репорты), кейс по тестированию микросервисов и Apache Kafka (`microservices-case-study`), тест-анализ Яндекс Самоката.
+- [`yandex_api_stand_tests`](https://github.com/AnnaVanchina27/yandex_api_stand_tests) — 30 API-автотестов на Python (`pytest`, `requests`) для проверки создания пользователей и наборов продуктов.
+- [`yandex_samokat_api_project`](https://github.com/AnnaVanchina27/yandex_samokat_api_project) — автотест создания и получения заказа по треку (`pytest`, `requests`) и проверка данных в PostgreSQL.
 
 ## Контакты
-- Email: annavanchina@yandex.ru
-- Telegram: +79265787312
-- HH: https://podolsk.hh.ru/resume/bbe02195ff0d1464210039ed1f444b5a6e4c77
 
-## Статус
-Открыта к предложениям на позицию Инженер по тестированию / Manual QA.
+- Telegram: [@VanchinaAnna](https://t.me/VanchinaAnna)
+- Резюме: [hh.ru](https://hh.ru/resume/bbe02195ff0d1464210039ed1f444b5a6e4c77)
