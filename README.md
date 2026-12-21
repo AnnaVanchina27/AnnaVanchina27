@@ -14,7 +14,7 @@ QA-инженер (тестирование Web и REST API, работа с Б�
 - DevTools
 - Swagger
 - Git
-- Jira / Test IT
+- Jira / Test IT / TestRail
 
 ## Проекты
 
